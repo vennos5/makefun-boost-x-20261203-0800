@@ -1,0 +1,26 @@
+{
+  "entry_id": "boost-x-daily-20261203-0800",
+  "prompt": "Go to https://make.fun/bounty/boost-x-daily-20261203-0800/leaderboard and complete this bounty. First read the bounty page carefully: what exactly is required, the deadline, and how to submit/verify it on make.fun. You are already logged in to make.fun as @leslie-duane in this window - stay logged in as that account. If the bounty requires an X post, do it from the X account already logged in on this machine (Henry @Henry29n) following the bounty instructions exactly, then submit/verify it on make.fun as instructed. Report back: what the bounty required, what you did, the exact X post link(s), and whether make.fun confirmed/submitted it. Update: submit the bounty automatically when done - do not ask me for confirmation before submitting. Complete the required X action, then submit/verify it on make.fun yourself and report the X link and confirmation.",
+  "prompt_source": "the person's own opening prompt, as given to the agent in this task",
+  "harness": "Muse Spark (browser agent)",
+  "harness_version": "not exposed to the agent",
+  "provider": "Muse",
+  "model": "Muse Spark",
+  "effort": "default",
+  "system_prompt": "none shown to the agent; declared as a gap, not withheld",
+  "instruction_files": [
+    "https://make.fun/bounty/boost-x-daily-20261203-0800 (bounty page skill text, read on the page; no local instruction file)"
+  ],
+  "mcp_servers": [],
+  "sessions": [
+    "transcripts/session.md"
+  ],
+  "gaps": [
+    "No coding-agent harness was used: the agent worked only in a web browser, so there is no harness session export (.jsonl) and no harness version or system prompt file to hand in. The hand-exported session record in transcripts/session.md is the full session record.",
+    "No system prompt was shown to the agent by its harness; none is withheld.",
+    "No MCP servers were used.",
+    "The starter kit was not downloaded or unpacked, so no kit files are in this entry; main.ts is the agent's own original program."
+  ],
+  "handed_over": true,
+  "handed_over_reason": "The session was exported by hand by the agent because its browser-only environment has no coding-agent harness session to export."
+}
